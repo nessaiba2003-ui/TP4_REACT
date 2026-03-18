@@ -1,70 +1,18 @@
-# Getting Started with Create React App
-
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
-## Available Scripts
-
-In the project directory, you can run:
-
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+TP : Création d'une To-Do List Interactive avec React
+Ce TP a pour objectif de maîtriser la gestion de l'état local avec le hook useState, la communication entre composants via les props, et la structuration d'une application React modulaire.
+🎯 Objectifs
+Gérer un état complexe (tableau d'objets) avec useState.
+Passer des fonctions en tant que props du parent vers les enfants.
+Implémenter le CRUD de base (Create, Read, Update, Delete) :
+Ajouter une tâche via un formulaire.
+Afficher la liste dynamiquement.
+Modifier l'état d'une tâche (terminée ou non).
+Supprimer une tâche de la liste.
+🛠️ Architecture du Projet
+<img width="262" height="751" alt="image" src="https://github.com/user-attachments/assets/4394ad99-ce3e-4c32-b80f-8141d0f85139" />
+### affichage
+<img width="1477" height="705" alt="Screenshot 2026-03-18 183206" src="https://github.com/user-attachments/assets/f38016ed-5928-47ff-a65c-ea5cea39e3c3" />
+<img width="817" height="427" alt="Screenshot 2026-03-18 203230" src="https://github.com/user-attachments/assets/831eeced-a784-4d95-b75b-9d156d4f93d1" />
+<img width="862" height="398" alt="Screenshot 2026-03-18 203244" src="https://github.com/user-attachments/assets/ae6e78ee-e496-4ad9-8d6a-1e377b4ffa0b" />
+<img width="856" height="456" alt="Screenshot 2026-03-18 204229" src="https://github.com/user-attachments/assets/a97a6319-7f17-4d5e-8118-7bb4fc7e6c60" />
+<img width="582" height="426" alt="Screenshot 2026-03-18 204239" src="https://github.com/user-attachments/assets/82e50910-40a1-4815-b4e7-de2d7fdd5c15" />
